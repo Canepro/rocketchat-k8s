@@ -114,7 +114,7 @@ EOF
           WORKDIR="${WORKSPACE:-$(pwd)}"
           TF_BIN_DIR="${WORKDIR}/.bin"
           mkdir -p "$TF_BIN_DIR"
-          TERRAFORM_VERSION=$(curl -s https://checkpoint-api.hashicorp.com/v1/check/terraform | grep -o '"current_version":"[^"]*' | cut -d'"' -f4)
+          TERRAFORM_VERSION=1.17.3
           curl -fsSL "https://releases.hashicorp.com/terraform/${TERRAFORM_VERSION}/terraform_${TERRAFORM_VERSION}_linux_amd64.zip" -o terraform.zip
           TMP_TF_DIR="$(mktemp -d)"
           if command -v python3 >/dev/null 2>&1; then
