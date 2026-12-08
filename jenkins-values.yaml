@@ -294,7 +294,7 @@ agent:
         nodeUsageMode: EXCLUSIVE
         containers:
           - name: terraform
-            image: hashicorp/terraform:latest
+            image: hashicorp/terraform:1.17.3
             command: "/bin/sh -c"
             args: "cat"
             ttyEnabled: true
